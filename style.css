@@ -1,0 +1,266 @@
+:root{
+    --color-darkpurple:#4d3566;
+    --color-lightpurple:#916fae;
+    --color-palepurple:#f9f2ff;
+    --color-white:#ece7f1;
+    --color-gold:#b17f4a;
+    --color-grey:#383838;
+
+    --title-font: "Caveat", cursive;
+    --text-font: "Montserrat", sans-serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+h2{
+    font-family: var(--title-font);
+    color: var(--color-darkpurple);
+    font-size: 2rem;
+}
+
+p,span{
+    font-family: var(--text-font);
+    color: var(--color-grey);
+    font-size: 0.9rem;
+
+}
+
+body{
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100vw;
+}
+
+header{
+    display: flex;
+    height: 60px;
+    justify-content: space-around;
+    
+    background-color: var(--color-darkpurple);
+}
+
+.logo{
+    height: 80%;
+}
+nav{
+    display: flex;
+
+    align-items: center;
+}
+
+nav a{
+    margin: 0 10px 0 10px;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color-white);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+.title__section{
+    display: flex;
+    align-items: center;
+    
+    height: 40vh;
+    
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0)),url(media/chien-yorkshire-course-herbe.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    width: 30vw;
+
+    margin-left: 20vw;
+
+    font-size: 2.2rem;
+    font-family: var(--text-font);
+    color: var(--color-white);
+    text-shadow: 0 0 15px black;
+
+}
+
+.york__section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height: 30vh;
+}
+
+.york__section p{
+    text-align: center;
+    width: 60vw;
+    margin: 30px 0 0 0;
+}
+
+.teacher__section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--color-palepurple);
+}
+
+.photo__owner{
+    height: 40vh;
+
+    margin: 10px;
+
+}
+
+.teacher__section__text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 50px;
+    width: 30vw;
+
+}
+
+.teacher__section__text h2{
+    text-align: left;
+}
+
+.teacher__section__text p{
+    text-align: left;
+    margin: 10px 0 10px 0;
+}
+
+.teacher__section__text button{
+    align-self: flex-start;
+    background-color: var(--color-gold);
+    color: var(--color-white);
+
+    margin-top: 20px;
+    padding: 10px 20px 10px 20px;
+    border: none;
+    border-radius: 30px;
+}
+
+.pedigree__section{
+    display: flex;
+    flex-direction: column;
+}
+
+.pedigree__section img{
+    width: 100vw;
+}
+
+.pedigree__section h2{
+    height: 50%;
+
+    padding: 20px 50px 20px 50px;
+    text-align: center;
+
+    background-image: url(media/FOND_OS.jpg);
+    background-color: var(--color-gold);
+    background-blend-mode: multiply;
+    background-size: cover;
+    color: var(--color-white);
+}
+
+.internal__links__section{
+    display: flex;
+    justify-content: center;
+
+    margin: 50px;
+}
+
+.internal__links__section div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.internal__links__section img{
+    height: 10vh;
+    border-radius: 50%;
+    border: 8px solid var(--color-lightpurple);
+}
+
+h3{
+    text-align: center;
+
+
+    font-family: var(--text-font);
+    color: var(--color-darkpurple);
+    margin: 10px 0 0 0;
+}
+
+.internal__links__section p{
+    text-align: center;
+    width: 70%;
+    margin: 20px;
+}
+
+.internal__links__section button{
+    color: var(--color-white);
+    background-color: var(--color-darkpurple);
+    border: none;
+    border-radius: 30px;
+
+    padding: 10px 20px;
+    font-family: var(--text-font);
+    font-weight: 600;
+}
+
+.bottom__photo__section{
+    height: 30vh;
+    background-image: url(media/chien-yorkshire-terrier-jardin.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+footer{
+    background-color: var(--color-lightpurple);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer section{
+    margin: 50px;
+}
+
+footer p{
+    color: var(--color-white);
+}
+
+footer h2{
+    color: var(--color-white);
+
+}
+.external__links{
+    color: var(--color-white);
+}
+
+.contact_info{
+    display: flex;
+    flex-direction: column;
+}
+footer span{
+    color: var(--color-darkpurple);
+    margin: 10px 0;
+}
+
+.footer__logo{
+    width: 10vw;
+}
+
+
